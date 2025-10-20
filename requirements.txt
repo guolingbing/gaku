@@ -1,0 +1,11 @@
+langchain
+langchain_ollama
+langchain-openai
+langgraph
+transformers
+sentence-transformers
+networkx
+jupyter
+pandas
+numpy
+scikit-learn
